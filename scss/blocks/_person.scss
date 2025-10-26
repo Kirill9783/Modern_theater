@@ -1,0 +1,13 @@
+.person {
+
+  &__img  {
+    margin: 0 0 30px;
+  }
+
+  &__name {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    text-transform: uppercase;
+  }
+}

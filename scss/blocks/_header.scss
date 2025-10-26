@@ -1,0 +1,34 @@
+.header {
+  padding: 42px 0 38px;
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 32px;
+  }
+
+  &__burger {
+    display: none;
+
+    &-btn {
+      border: none;
+      background-color: transparent;
+    }
+  }
+
+  &__aid-icon {
+    width: 33px;
+    height: 33px;
+  }
+
+  &__logo-icon {
+    width: 817px;
+    height: 119px;
+  }
+
+  &__search-icon {
+    width: 41px;
+    height: 41px;
+  }
+}

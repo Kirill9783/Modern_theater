@@ -1,0 +1,62 @@
+.genre {
+  padding: 0 0 70px;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    margin: 0 0 10px;
+  }
+
+  &__description {
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 100%;
+    margin: 0 0 30px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(100px, 1fr));
+    align-items: center;
+    margin: 0 0 60px;
+  }
+
+  &__news {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 100%;
+    margin: 0 0 60px;
+  }
+
+  &__sponsor-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 60px;
+  }
+
+  &__sponsor-img {
+    width: 187px;
+    height: 121px;
+  }
+
+  &__cite {
+    font-weight: 300;
+    font-size: 35px;
+    line-height: 100%;
+
+    & span {
+      font-weight: 700;
+    }
+  }
+}

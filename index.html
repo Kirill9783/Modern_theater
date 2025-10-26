@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Описание">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" defer src="js/index.js"></script>
+    <title>Театр модерн</title>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__wrapper">
+            <div class="header__top">
+                <div class="header__burger">
+                    <button class="header__burger-btn burger" type="button" aria-label="Открыть меню">
+                        <span class="burger__menu"></span>
+                    </button>
+                </div>
+                <button class="header__aid btn btn--aid">
+                    <svg class="header__aid-icon" width="33" height="34" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#aid-icon"></use>
+                    </svg>
+                    поддержи театр
+                </button>
+                <a href="#" class="header__logo-link" aria-label="Ссылка на главную страницу">
+                    <svg class="header__logo-icon" width="817" height="119" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#logo-icon"></use>
+                    </svg>
+                </a>
+                <button class="header__search btn btn--search" aria-label="Кнопка поиска">
+                    <svg class="header__search-icon" width="41" height="41" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#search-icon"></use>
+                    </svg>
+                </button>
+            </div>
+            <nav class="header__main-nav main-nav">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Билеты</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Спектакли</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">О&nbsp;театре</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Новости</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Труппа</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link main-nav__link--vip" href="#">VIP</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Галерея</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">интервью</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Отзывы</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">М-буфет</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Бутик</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="container">
+            <h1 class="visually-hidden">Репертуар</h1>
+            <div class="hero__wrapper">
+                <div class="hero__swiper swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/hero/hero-img-leo.webp 1x, images/hero/hero-img-leo@2x.webp 2x">
+                                <img class="hero__img" src="images/hero/hero-img-leo.jpg"
+                                     srcset="images/hero/hero-img-leo@2x.jpg 2x"
+                                     width="1429" height="658"
+                                     alt="Изображение производства">
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/hero/hero-img-leo.webp 1x, images/hero/hero-img-leo@2x.webp 2x">
+                                <img class="hero__img" src="images/hero/hero-img-leo.jpg"
+                                     srcset="images/hero/hero-img-leo@2x.jpg 2x"
+                                     width="1429" height="658"
+                                     alt="Изображение производства">
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/hero/hero-img-leo.webp 1x, images/hero/hero-img-leo@2x.webp 2x">
+                                <img class="hero__img" src="images/hero/hero-img-leo.jpg"
+                                     srcset="images/hero/hero-img-leo@2x.jpg 2x"
+                                     width="1429" height="658"
+                                     alt="Изображение производства">
+                            </picture>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="hero__swiper-pagination"></div>
+                </div>
+                <div class="hero__buy">
+                    <h2 class="hero__name">Леонардо</h2>
+                    <button class="hero__btn btn btn--buy">Купить билет</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="choose">
+        <div class="container">
+            <h2 class="visually-hidden">Афиша</h2>
+            <div class="choose__wrapper">
+                <ul class="links">
+                    <li class="links__item">
+                        <a class="links__link links__link--tickets" href="#">
+                            Афиша | Билеты
+                            <svg class="links__icon" width="41" height="41" aria-hidden="true">
+                                <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="links__item">
+                        <a class="links__link" href="#">
+                            Отзывы
+                            <svg class="links__icon" width="41" height="41" aria-hidden="true">
+                                <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="links__item">
+                        <a class="links__link" href="#">
+                            Новости
+                            <svg class="links__icon" width="41" height="41" aria-hidden="true">
+                                <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="links__item">
+                        <a class="links__link" href="#">
+                            бутик
+                            <svg class="links__icon" width="41" height="41" aria-hidden="true">
+                                <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="affiche">
+        <div class="container">
+            <h2 class="visually-hidden">Афиша</h2>
+            <div class="affiche__wrapper">
+                <ul class="affiche__list plakat">
+                    <li class="plakat__item">
+                        <div class="plakat__card plakat__card--small">
+                            <div class="swiper plakat__swiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img class="plakat__swiper-img" src="/images/plakat/plakat-slider-img.jpg"
+                                             width="465" height="661" alt="Спектакль">
+                                    </div>
+                                </div>
+                                <div class="plakat__swiper-pagination"></div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="plakat__item">
+                        <div class="plakat__card plakat__card--small">
+                            <div class="plakat__images">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/plakat/season-img.webp 1x, images/plakat/season-img@2x.webp 2x">
+                                    <img class="plakat__img" src="images/plakat/season-img.jpg"
+                                         srcset="images/plakat/season-img@2x.jpg 2x"
+                                         width="703" height="499"
+                                         alt="Изображение производства">
+                                </picture>
+                                <div class="plakat__when">
+                                    <span class="plakat__when-date">26</span>
+                                    <span class="plakat__when-month">августа</span>
+                                    <span class="plakat__when-time">ВТ - 19:00</span>
+                                </div>
+                                <p class="plakat__premiere">Премьера</p>
+                            </div>
+                            <div class="plakat__inner">
+                                <div class="plakat__scene">
+                                    <h3 class="plakat__title">Малая сцена</h3>
+                                    <p class="plakat__author">Автор Н. Воронов, Режиссер Ш. Мухамедов</p>
+                                </div>
+                                <div class="plakat__bottom">
+                                    <button class="plakat__btn btn btn--buy-small">Купить билет</button>
+                                    <a class="plakat__link" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="plakat__item">
+                        <div class="plakat__card plakat__card--small">
+                            <div class="plakat__images">
+                                <img class="plakat__img" src="images/plakat/plakat-gif.gif"
+                                     width="742" height="408"
+                                     alt="Изображение производства">
+                                <div class="plakat__when">
+                                    <span class="plakat__when-date">26</span>
+                                    <span class="plakat__when-month">августа</span>
+                                    <span class="plakat__when-time">ВТ - 19:00</span>
+                                </div>
+                            </div>
+                            <div class="plakat__inner">
+                                <div class="plakat__scene">
+                                    <h3 class="plakat__title">Малая сцена</h3>
+                                    <p class="plakat__author">Автор Н. Воронов, Режиссер Ш. Мухамедов</p>
+                                </div>
+                                <div class="plakat__bottom">
+                                    <button class="plakat__btn btn btn--buy-small">Купить билет</button>
+                                    <a class="plakat__link" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="plakat__item">
+                        <div class="plakat__card">
+                            <div class="plakat__images">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/plakat/want-img.webp 1x, images/plakat/want-img@2x.webp 2x">
+                                    <img class="plakat__img" src="images/plakat/want-img.jpg"
+                                         srcset="images/plakat/want-img@2x.jpg 2x"
+                                         width="465" height="498"
+                                         alt="Изображение производства">
+                                </picture>
+                                <div class="plakat__when">
+                                    <span class="plakat__when-date">27</span>
+                                    <span class="plakat__when-month">августа</span>
+                                    <span class="plakat__when-time">CP - 19:00</span>
+                                </div>
+                                <p class="plakat__premiere">Премьера</p>
+                            </div>
+                            <div class="plakat__inner">
+                                <div class="plakat__scene">
+                                    <h3 class="plakat__title">Малая сцена</h3>
+                                    <p class="plakat__author">Автор Н. Воронов, Режиссер Ш. Мухамедов</p>
+                                </div>
+                                <div class="plakat__bottom">
+                                    <button class="plakat__btn btn btn--buy-small">Купить билет</button>
+                                    <a class="plakat__link" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="plakat__item">
+                        <div class="plakat__card">
+                            <div class="plakat__images">
+                                <picture>
+                                    <img class="plakat__img" src="images/plakat/plakat-gig-cars.gif"
+                                         width="718" height="768"
+                                         alt="Изображение производства">
+                                </picture>
+                                <div class="plakat__when">
+                                    <span class="plakat__when-date">27</span>
+                                    <span class="plakat__when-month">августа</span>
+                                    <span class="plakat__when-time">CP - 19:00</span>
+                                </div>
+                            </div>
+                            <div class="plakat__inner">
+                                <div class="plakat__scene">
+                                    <h3 class="plakat__title">Малая сцена</h3>
+                                    <p class="plakat__author">Автор Н. Воронов, Режиссер Ш. Мухамедов</p>
+                                </div>
+                                <div class="plakat__bottom">
+                                    <button class="plakat__btn btn btn--buy-small">Купить билет</button>
+                                    <a class="plakat__link" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="plakat__item">
+                        <div class="plakat__card">
+                            <div class="plakat__images">
+                                <picture>
+                                    <img class="plakat__img" src="images/plakat/plakat-gif-head.gif"
+                                         width="742" height="408"
+                                         alt="Изображение производства">
+                                </picture>
+                                <div class="plakat__when">
+                                    <span class="plakat__when-date">26</span>
+                                    <span class="plakat__when-month">августа</span>
+                                    <span class="plakat__when-time">ВТ - 19:00</span>
+                                </div>
+                            </div>
+                            <div class="plakat__inner">
+                                <div class="plakat__scene">
+                                    <h3 class="plakat__title">Малая сцена</h3>
+                                    <p class="plakat__author">Автор Н. Воронов, Режиссер Ш. Мухамедов</p>
+                                </div>
+                                <div class="plakat__bottom">
+                                    <button class="plakat__btn btn btn--buy-small">Купить билет</button>
+                                    <a class="plakat__link" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <button class="affiche__more btn btn--more">Показать ещё</button>
+            </div>
+        </div>
+    </section>
+    <section class="repertoire">
+        <div class="container">
+            <h2 class="visually-hidden">Репертуар</h2>
+            <div class="repertoire__wrapper">
+                <a class="repertoire__link" href="#">Репертуар</a>
+                <div class="swiper repertoire__swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/night.webp 1x, images/repertoire/night_2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/night.png"
+                                         srcset="images/repertoire/night@2x.png 2x"
+                                         width="264" height="404" loading="lazy"
+                                         alt="Ночь в Лиссабоне">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/court.webp 1x, images/repertoire/court@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/court.png"
+                                         srcset="images/repertoire/court@2x.png 2x"
+                                         width="266" height="404"
+                                         alt="Скотный двор">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/flowers.webp 1x, images/repertoire/flowers@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/flowers.png"
+                                         srcset="images/repertoire/flowers@2x.png 2x"
+                                         width="265" height="404"
+                                         alt="Цветы для Элджернона">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/night.webp 1x, images/repertoire/night_2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/night.png"
+                                         srcset="images/repertoire/night@2x.png 2x"
+                                         width="264" height="404"
+                                         alt="Ночь в Лиссабоне">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/court.webp 1x, images/repertoire/court@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/court.png"
+                                         srcset="images/repertoire/court@2x.png 2x"
+                                         width="266" height="404"
+                                         alt="Скотный двор">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/flowers.webp 1x, images/repertoire/flowers@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/flowers.png"
+                                         srcset="images/repertoire/flowers@2x.png 2x"
+                                         width="265" height="404"
+                                         alt="Цветы для Элджернона">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/veronika.webp 1x, images/repertoire/veronika@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/veronika.png"
+                                         srcset="images/repertoire/veronika@2x.png 2x"
+                                         width="264" height="404"
+                                         alt="Вероника решает">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/not-needed.webp 1x, images/repertoire/not-needed@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/not-needed.png"
+                                         srcset="images/repertoire/not-needed@2x.png 2x"
+                                         width="266" height="404"
+                                         alt="Цветы нам не нужны">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/judas.webp 1x, images/repertoire/judas@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/judas.png"
+                                         srcset="images/repertoire/judas@2x.png 2x"
+                                         width="265" height="404"
+                                         alt="Иуда">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/veronika.webp 1x, images/repertoire/veronika@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/veronika.png"
+                                         srcset="images/repertoire/veronika@2x.png 2x"
+                                         width="264" height="404"
+                                         alt="Вероника решает">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/not-needed.webp 1x, images/repertoire/not-needed@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/not-needed.png"
+                                         srcset="images/repertoire/not-needed@2x.png 2x"
+                                         width="266" height="404"
+                                         alt="Цветы нам не нужны">
+                                </picture>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#" class="repertoire__slide">
+                                <picture>
+                                    <source type="image/webp"
+                                            srcset="images/repertoire/judas.webp 1x, images/repertoire/judas@2x.webp 2x">
+                                    <img class="repertoire__img" src="images/repertoire/judas.png"
+                                         srcset="images/repertoire/judas@2x.png 2x"
+                                         width="265" height="404"
+                                         alt="Иуда">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <!--                    <div class="repertoire__swiper-pagination"></div>-->
+                </div>
+                <button class="repertoire__next">
+                    <svg class="repertoire__icon" width="19" height="37" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                    </svg>
+                </button>
+                <button class="repertoire__prev">
+                    <svg class="repertoire__icon" width="19" height="37" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="interview">
+        <div class="container">
+            <h2 class="visually-hidden">Интервью</h2>
+            <div class="interview__wrapper">
+                <a class="interview__link" href="#">Интервью</a>
+                <ul class="interview__list">
+                    <li class="interview__item">
+                        <div class="person">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/interview/tony.webp 1x, images/interview/tony@2x.webp 2x">
+                                <img class="person__img" src="images/interview/tony.jpg"
+                                     srcset="images/interview/tony@2x.jpg 2x"
+                                     width="366" height="372" loading="lazy"
+                                     alt="Тони Карапетян">
+                            </picture>
+                            <p class="person__name">Тони Карапетян</p>
+                        </div>
+                    </li>
+                    <li class="interview__item">
+                        <div class="person">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/interview/alex.webp 1x, images/interview/alex@2x.webp 2x">
+                                <img class="person__img" src="images/interview/alex.jpg"
+                                     srcset="images/interview/alex@2x.jpg 2x"
+                                     width="366" height="372" loading="lazy"
+                                     alt="Алексей Шошев">
+                            </picture>
+                            <p class="person__name">Алексей Шошев</p>
+                        </div>
+                    </li>
+                    <li class="interview__item">
+                        <div class="person">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/interview/nastya.webp 1x, images/interview/nastya@2x.webp 2x">
+                                <img class="person__img" src="images/interview/nastya.jpg"
+                                     srcset="images/interview/nastya@2x.jpg 2x"
+                                     width="366" height="366" loading="lazy"
+                                     alt="Анастасия Сычева">
+                            </picture>
+                            <p class="person__name">Анастасия Сычева</p>
+                        </div>
+                    </li>
+                    <li class="interview__item">
+                        <div class="person">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/interview/vildan.webp 1x, images/interview/vildan@2x.webp 2x">
+                                <img class="person__img" src="images/interview/vildan.jpg"
+                                     srcset="images/interview/vildan@2x.jpg 2x"
+                                     width="366" height="366" loading="lazy"
+                                     alt="Вильдан Фасхутдинов">
+                            </picture>
+                            <p class="person__name">Вильдан Фасхутдинов</p>
+                        </div>
+                    </li>
+                    <li class="interview__item">
+                        <div class="person">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/interview/anna.webp 1x, images/interview/anna@2x.webp 2x">
+                                <img class="person__img" src="images/interview/anna.jpg"
+                                     srcset="images/interview/anna@2x.jpg 2x"
+                                     width="366" height="366" loading="lazy"
+                                     alt="Анна Каменкова">
+                            </picture>
+                            <p class="person__name">Анна Каменкова</p>
+                        </div>
+                    </li>
+                    <li class="interview__item">
+                        <div class="person">
+                            <picture>
+                                <source type="image/webp"
+                                        srcset="images/interview/nadya.webp 1x, images/interview/nadya@2x.webp 2x">
+                                <img class="person__img" src="images/interview/nadya.jpg"
+                                     srcset="images/interview/nadya@2x.jpg 2x"
+                                     width="366" height="366" loading="lazy"
+                                     alt="Надежда Меньшова">
+                            </picture>
+                            <p class="person__name">Надежда Меньшова</p>
+                        </div>
+                    </li>
+                </ul>
+                <blockquote class="interview__quote quote">
+                    <p class="quote__text">
+                        Театр&nbsp;&mdash; это не&nbsp;здание. Это, прежде всего, люди, которые там работают и&nbsp;которые
+                        приходят на&nbsp;спектакли. Вы&nbsp;приходите в&nbsp;театр и&nbsp;приобретаете немного знаний о&nbsp;себе.
+                        Театр&nbsp;&mdash; это живая традиция, непрерывно развивающаяся и&nbsp;обновляющаяся. Театр&nbsp;&mdash;
+                        это всегда высказывание. &laquo;Модерн&raquo; хочет жить&nbsp;&mdash; ярко, полно,
+                        по-настоящему! Мы&nbsp;хотим говорить со&nbsp;зрителем современным языком&nbsp;&mdash; даже если
+                        на&nbsp;сцене классическое произведение. &laquo;Модерн&raquo;&nbsp;&mdash; значит современный и&nbsp;он&nbsp;верен
+                        традициям русского театра.
+                    </p>
+                    <p class="quote__signature">
+                        <q>Поменяем, как только появится</q>
+                        <svg class="quote__icon" width="352" height="137" aria-hidden="true">
+                            <use xlink:href="images/sprite.svg#signature-icon"></use>
+                        </svg>
+                    </p>
+                    <cite class="quote__cite">
+                        Юрий Грымов, художественный руководитель Московского драматического театра &laquo;Модерн&raquo;
+                    </cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+    <section class="reviews">
+        <div class="container">
+            <h2 class="visually-hidden">Отзывы</h2>
+            <div class="reviews__wrapper">
+                <a class="reviews__link" href="#">Отзывы</a>
+                <ul class="reviews__list">
+                    <li class="reviews__item">
+                        <div class="reviews-card">
+                            <h3 class="reviews-card__name">Ольга</h3>
+                            <p class="reviews-card__date">23 июня 2025</p>
+                            <p class="reviews-card__description">
+                                Спектакль &laquo;Цветы нам не&nbsp;нужны&raquo;: когда становишься зрителем не&nbsp;просто
+                                спектакля, а&nbsp;процесса, истории, результата многолетнего исследования режиссера...
+                                Такая возможность увидеть, услышать&nbsp;и
+                            </p>
+                            <a class="reviews-card__link" href="#" aria-label="Подробнее">
+                                <svg class="reviews-card__icon" width="41" height="33" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#to-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="reviews__item">
+                        <div class="reviews-card">
+                            <h3 class="reviews-card__name">Ольга</h3>
+                            <p class="reviews-card__date">23 июня 2025</p>
+                            <p class="reviews-card__description">
+                                Спектакль &laquo;Цветы нам не&nbsp;нужны&raquo;: когда становишься зрителем не&nbsp;просто
+                                спектакля, а&nbsp;процесса, истории, результата многолетнего исследования режиссера...
+                                Такая возможность увидеть, услышать&nbsp;и
+                            </p>
+                            <a class="reviews-card__link" href="#" aria-label="Подробнее">
+                                <svg class="reviews-card__icon" width="41" height="33" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#to-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="interesting">
+        <div class="container">
+            <div class="interesting__wrapper">
+                <h2 class="interesting__title">Интересное</h2>
+                <ul class="interesting__list">
+                    <li class="interesting__item">
+                        <div class="interesting-card">
+                            <img class="interesting-card__img" src="images/interesting/ring-img.png" width="363"
+                                 height="310" alt="Колокольчик в руке">
+                            <div class="interesting-card__inner">
+                                <h3 class="interesting-card__title">Третий звонок</h3>
+                                <p class="interesting-card__description">
+                                    Обратите внимание: вход в&nbsp;зал после третьего звонка запрещен!
+                                </p>
+                                <a class="interesting-card__link" href="#" aria-label="Подробнее">
+                                    <svg class="interesting-card__icon" width="41" height="33" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#to-icon"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interesting__item">
+                        <div class="interesting-card">
+                            <img class="interesting-card__img" src="images/interesting/radio-img.png" width="363"
+                                 height="310" alt="Колокольчик в руке">
+                            <div class="interesting-card__inner">
+                                <h3 class="interesting-card__title">Авторская программа Юрия Грымова</h3>
+                                <p class="interesting-card__description">
+                                    &laquo;Человек с&nbsp;Большой буквы&raquo;&nbsp;&mdash; вт/чт 17:40, Радио&nbsp;7.м
+                                </p>
+                                <a class="interesting-card__link" href="#" aria-label="Подробнее">
+                                    <svg class="interesting-card__icon" width="41" height="33" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#to-icon"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interesting__item">
+                        <div class="interesting-card">
+                            <img class="interesting-card__img" src="images/interesting/bufet-img.png" width="363"
+                                 height="310" alt="Колокольчик в руке">
+                            <div class="interesting-card__inner">
+                                <h3 class="interesting-card__title">М-буфет</h3>
+                                <p class="interesting-card__description">
+                                    Оригинальные и&nbsp;вкусные закуски, десерты, сувенирные сладости ресторана &laquo;Луч&raquo;!
+                                </p>
+                                <a class="interesting-card__link" href="#" aria-label="Подробнее">
+                                    <svg class="interesting-card__icon" width="41" height="33" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#to-icon"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interesting__item">
+                        <div class="interesting-card">
+                            <img class="interesting-card__img" src="images/interesting/online-img.png" width="363"
+                                 height="310" alt="Колокольчик в руке">
+                            <div class="interesting-card__inner">
+                                <h3 class="interesting-card__title">Онлайн-Магазин</h3>
+                                <p class="interesting-card__description">
+                                    В&nbsp;фойе театра&nbsp;&mdash; фирменные сувениры &laquo;МОДЕРН&raquo;
+                                </p>
+                                <a class="interesting-card__link" href="#" aria-label="Подробнее">
+                                    <svg class="interesting-card__icon" width="41" height="33" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#to-icon"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interesting__item">
+                        <div class="interesting-card">
+                            <img class="interesting-card__img" src="images/interesting/meet-img.png" width="363"
+                                 height="310" alt="Колокольчик в руке">
+                            <div class="interesting-card__inner">
+                                <h3 class="interesting-card__title">Встречи со&nbsp;зрителями</h3>
+                                <p class="interesting-card__description">
+                                    После спектаклей &laquo;МОДЕРН&raquo;&nbsp;&mdash; встречи с&nbsp;Юрием Грымовым и&nbsp;актёрами.
+                                    Подробности на&nbsp;сайте
+                                </p>
+                                <a class="interesting-card__link" href="#" aria-label="Подробнее">
+                                    <svg class="interesting-card__icon" width="41" height="33" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#to-icon"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interesting__item">
+                        <div class="interesting-card">
+                            <img class="interesting-card__img" src="images/interesting/special-img.png" width="363"
+                                 height="310" alt="Колокольчик в руке">
+                            <div class="interesting-card__inner">
+                                <h3 class="interesting-card__title">Специальный проект театра «МОДЕРН»</h3>
+                                <p class="interesting-card__description">
+                                    &laquo;МОДЕРН&raquo; продолжает проект &laquo;ПРИХОДИТЕ СЕГОДНЯ&raquo;
+                                </p>
+                                <a class="interesting-card__link" href="#" aria-label="Подробнее">
+                                    <svg class="interesting-card__icon" width="41" height="33" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#to-icon"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="genre">
+        <div class="container">
+            <div class="genre__wrapper">
+                <h2 class="genre__title">Московский театр «Модерн»</h2>
+                <p class="genre__description">ждет своего зрителя на сценах</p>
+                <ul class="genre__list">
+                    <li class="genre__item">
+                        <div class="genre-card">
+                            <img class="genre-card__img" src="images/genre/drama.png" width="191" height="230"
+                                 alt="Драма">
+                        </div>
+                    </li>
+                    <li class="genre__item">
+                        <div class="genre-card">
+                            <img class="genre-card__img" src="images/genre/trag.png" width="189" height="246"
+                                 alt="Трагедия">
+                        </div>
+                    </li>
+                    <li class="genre__item">
+                        <div class="genre-card">
+                            <img class="genre-card__img" src="images/genre/comedy.png" width="181" height="211"
+                                 alt="Комедия">
+                        </div>
+                    </li>
+                    <li class="genre__item">
+                        <div class="genre-card">
+                            <img class="genre-card__img" src="images/genre/child.png" width="199" height="198"
+                                 alt="Детские">
+                        </div>
+                    </li>
+                    <li class="genre__item">
+                        <div class="genre-card">
+                            <img class="genre-card__img" src="images/genre/other.png" width="171" height="215"
+                                 alt="другое">
+                        </div>
+                    </li>
+                    <li class="genre__item">
+                        <div class="genre-card">
+                            <img class="genre-card__img" src="images/genre/lek.png" alt="Лекции">
+                        </div>
+                    </li>
+                </ul>
+                <p class="genre__news">Репертуар театра регулярно пополняется новыми постановками.</p>
+                <ul class="genre__sponsor-list">
+                    <li class="genre__sponsor__item">
+                        <a class="genre__sponsor-link" href="#" aria-label="Альфа-Банк">
+                            <img class="genre__sponsor-img" src="/images/genre/alfa.png" width="187" height="122"
+                                 alt="Альфа-Банк">
+                        </a>
+                    </li>
+                    <li class="genre__sponsor__item">
+                        <a class="genre__sponsor-link" href="#" aria-label="Наше радио">
+                            <img class="genre__sponsor-img" src="/images/genre/our.png" width="187" height="122"
+                                 alt="Наше радио">
+                        </a>
+                    </li>
+                    <li class="genre__sponsor__item">
+                        <a class="genre__sponsor-link" href="#" aria-label="Национальная служба новостей">
+                            <img class="genre__sponsor-img" src="/images/genre/nsn.png" width="186" height="132"
+                                 alt="Национальная служба новостей">
+                        </a>
+                    </li>
+                    <li class="genre__sponsor__item">
+                        <a class="genre__sponsor-link" href="#" aria-label="Известия">
+                            <img class="genre__sponsor-img" src="/images/genre/iz.png" width="187" height="122"
+                                 alt="Известия">
+                        </a>
+                    </li>
+                    <li class="genre__sponsor__item">
+                        <a class="genre__sponsor-link" href="#" aria-label="Газета.ru">
+                            <img class="genre__sponsor-img" src="/images/genre/gazeta.png" width="187" height="132"
+                                 alt="Газета.ru">
+                        </a>
+                    </li>
+                </ul>
+                <p class="genre__cite">
+                    Увидимся в театре! <span>Юрий Грымов</span>
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__wrapper">
+            <ul class="footer__top-list">
+                <li class="footer__top-item">
+                    <div class="social">
+                        <p class="social__text">
+                            Присоединяйтесь к&nbsp;нам в&nbsp;социальных сетях
+                        </p>
+                        <ul class="social__list">
+                            <li class="social__item">
+                                <a class="social__link" href="#" aria-label="Ссылка в Telegram">
+                                    <svg class="social__icon" width="22" height="18" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#tg-icon"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="social__item">
+                                <a class="social__link" href="#" aria-label="Ссылка в Telegram">
+                                    <svg class="social__icon" width="22" height="18" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#vk-icon"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="social__item">
+                                <a class="social__link" href="#" aria-label="Ссылка в Telegram">
+                                    <svg class="social__icon" width="22" height="18" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#youtube-icon"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="footer__top-item">
+                    <div class="contacts-block">
+                        <a class="contacts-block__tel" href="tel:+74992613689">+7 (499) 261-36-89</a>
+                        <a class="contacts-block__email" href="mailto:teatrmodern@culture.mos.ru">teatrmodern@culture.mos.ru</a>
+                        <p class="contacts-block__address">
+                            Москва, Спартаковская площадь, 9/1м. &laquo;Бауманская&raquo;
+                        </p>
+                        <p class="contacts-block__address">
+                            Есть платные парковочные места
+                        </p>
+                    </div>
+                </li>
+            </ul>
+            <ul class="footer__cannot cannot">
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="85" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#cap-icon"></use>
+                    </svg>
+                </li>
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="79" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#undershirt-icon"></use>
+                    </svg>
+                </li>
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="79" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#backpack-icon"></use>
+                    </svg>
+                </li>
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="79" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#shirt-icon"></use>
+                    </svg>
+                </li>
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="79" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#slippers-icon"></use>
+                    </svg>
+                </li>
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="79" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#swimming-icon"></use>
+                    </svg>
+                </li>
+                <li class="cannot__item">
+                    <svg class="cannot__icon" width="79" height="79" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#shorts-icon"></use>
+                    </svg>
+                </li>
+            </ul>
+            <div class="footer__appeal">
+                <h3 class="footer__appeal-title">Уважаемые зрители!</h3>
+                <p class="footer__appeal-description">
+                    В&nbsp;нашем театре принят умеренный дресс-код: допустим нестрогий костюм, классические джинсы,
+                    полувечерние платья (стиль smart casual), after five (одежда после пяти).
+                </p>
+                <p class="footer__appeal-description footer__appeal-description--see">
+                    <q>Увидимся в&nbsp;театре!</q>
+                </p>
+                <p class="footer__appeal-description">Юрий Грымов</p>
+            </div>
+            <div class="footer__bottom">
+                <ul class="footer__bottom-information information">
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Активный гражданин">
+                            <img class="information__img" src="images/information/active.png" width="46" height="65"
+                                 alt="Активный гражданин">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Mos.ru">
+                            <img class="information__img" src="images/information/mosru.png" width="69" height="61"
+                                 alt="Mos.ru">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Департамент культуры города Москвы">
+                            <img class="information__img" src="images/information/department.png" width="130"
+                                 height="47" alt="Департамент культуры города Москвы">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Культура Москвы">
+                            <img class="information__img" src="images/information/culture.png" width="112" height="39"
+                                 alt="Культура Москвы">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Мос билет">
+                            <img class="information__img" src="images/information/ticket.png" width="130" height="40"
+                                 alt="Мос билет">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Независимая оценка">
+                            <img class="information__img" src="images/information/assessment.png" width="150"
+                                 height="47" alt="Независимая оценка">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Банк вакансий в культуре">
+                            <img class="information__img" src="images/information/vacancies.png" width="67" height="56"
+                                 alt="Банк вакансий в культуре">
+                        </a>
+                    </li>
+                    <li class="information__item">
+                        <a class="information__link" href="#" aria-label="Добрый клик">
+                            <img class="information__img" src="images/information/dk.png" width="73" height="61"
+                                 alt="Добрый клик">
+                        </a>
+                    </li>
+                </ul>
+                <div class="footer__nav nav">
+                    <ul class="nav__left-list">
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Спектакли</a>
+                        </li>
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Афиша</a>
+                        </li>
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Новости</a>
+                        </li>
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Труппа</a>
+                        </li>
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Магазин</a>
+                        </li>
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Отзывы</a>
+                        </li>
+                        <li class="nav__left-item">
+                            <a class="nav__left-link" href="#">Контакты</a>
+                        </li>
+                    </ul>
+                    <ul class="nav__middle-list">
+                        <li class="nav__middle-item">
+                            <h3 class="nav__middle-title">О театре</h3>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Миссия театра</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">История театра</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Художественный руководитель</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Директор</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Память</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Сцены и Залы</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Детские спектакли</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Детские спектакли</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Спецпроекты</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Пресса</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Вакансии</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Документы</a>
+                        </li>
+                        <li class="nav__middle-item">
+                            <a class="nav__middle-link" href="#">Билетные партнеры</a>
+                        </li>
+                    </ul>
+                    <ul class="nav__right-list">
+                        <li class="nav__right-item">
+                            <a class="nav__right-link" href="#">
+                                Билеты
+                            </a>
+                        </li>
+                        <li class="nav__right-item">
+                            <a class="nav__right-link" href="#">
+                                Правила покупки и&nbsp;переоформления билетов
+                            </a>
+                        </li>
+                        <li class="nav__right-item">
+                            <a class="nav__right-link" href="#">
+                                Возврат билетов
+                            </a>
+                        </li>
+                        <li class="nav__right-item">
+                            <a class="nav__right-link" href="#">
+                                Версия для слабовидящих
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__poll poll">
+                    <p class="poll__text">
+                        Примите участие в&nbsp;опросе!
+                        <svg class="poll__icon" width="73" height="73" aria-hidden="true">
+                            <use xlink:href="images/sprite.svg#poll-icon"></use>
+                        </svg>
+                    </p>
+                    <button class="poll__btn btn btn--poll">Оценить театр</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>

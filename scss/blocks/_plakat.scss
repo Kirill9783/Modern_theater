@@ -1,0 +1,231 @@
+.plakat {
+  //display: grid;
+  //grid-template-columns: 38.6% 22.8% 38.68%;
+  //grid-template-columns: 465px 270px minmax(100%, 1fr);
+  display: grid;
+  grid-template-columns: minmax(350px, 465px) 1fr minmax(350px, 465px);
+  //grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  //display: flex;
+  //flex-wrap: wrap;
+  gap: 30px;
+
+  &__card {
+    background-color: $color-black;
+    border-radius: 10px;
+    height: 100%;
+  }
+
+  &__item {
+    min-height: 675px;
+    height: 100%;
+
+    &:nth-child(1) {
+
+    }
+
+    &:nth-child(2) {
+      grid-column: span 2;
+
+      .plakat__images::after {
+        content: "";
+        background-image: $color-plakat-gradient;
+        position: absolute;
+        writing-mode: vertical-lr;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 140px;
+      }
+
+      .plakat__images::before {
+        content: "";
+        background-image: $color-plakat-gradient;
+        position: absolute;
+        writing-mode: vertical-lr;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 140px;
+        transform: rotate(180deg);
+      }
+    }
+
+    &:nth-child(3) {
+      grid-column: span 2;
+
+      .plakat__images::before {
+        content: "";
+        background-image: $color-plakat-gradient;
+        position: absolute;
+        writing-mode: vertical-lr;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 203px;
+        transform: rotate(180deg);
+      }
+    }
+
+    &:nth-child(4),
+    &:nth-child(5),
+    &:nth-child(6) {
+      .plakat__images::before {
+        content: "";
+        background-image: $color-plakat-gradient;
+        position: absolute;
+        writing-mode: vertical-lr;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 203px;
+        transform: rotate(180deg);
+      }
+    }
+
+    &:nth-child(6) {
+      grid-column: span 2;
+    }
+  }
+
+  &__images {
+    position: relative;
+  }
+
+  &__img {
+    border-radius: 10px;
+    height: 497px;
+  }
+
+  &__when {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+
+    &-date {
+      font-weight: 700;
+      font-size: 64px;
+      line-height: 100%;
+    }
+
+    &-month {
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 100%;
+      text-transform: uppercase;
+    }
+
+    &-time {
+      font-weight: 600;
+      font-size: 15.5px;
+      line-height: 100%;
+      text-transform: uppercase;
+      color: $color-pink-flamingo;
+    }
+  }
+
+  &__premiere {
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 60px;
+    line-height: 100%;
+    color: transparent; /* Цвет самого текста */
+    -webkit-text-stroke: 1px $color-white; /* Толщина и цвет контура */
+    //text-stroke: 1px red; /* Для браузеров без префикса */
+    position: absolute;
+    writing-mode: vertical-lr;
+    top: 5px;
+    left: 10px;
+    z-index: 1;
+  }
+
+  &__inner {
+    padding: 17px 13px 24px;
+  }
+
+  &__scene {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 0 0 25px;
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 100%;
+    color: $color-pink-flamingo;
+  }
+
+  &__author {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 100%;
+  }
+
+  &__bottom {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: auto 0 0;
+  }
+
+  &__link {
+    padding: 5px;
+    width: 184px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $color-white;
+    border: 1px solid $color-white;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 100%;
+    outline: none;
+    transition: background-color $transition-300, border-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      background-color: $color-deep-sky-blue2;
+      border-color: $color-deep-sky-blue2;
+    }
+  }
+
+  &__swiper {
+    height: 100%;
+
+    &-pagination {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      position: absolute;
+      z-index: 10;
+
+      .swiper-pagination-bullet {
+        background-color: $color-white;
+        width: 10px;
+        height: 10px;
+      }
+
+      .swiper-pagination-bullet-active {
+        background-color: $color-pink-flamingo;
+        box-shadow: 0 0 9.6px 0 $color-pink-flamingo-40;
+      }
+
+      --swiper-pagination-bottom: 15px;
+    }
+
+
+    &-img {
+      height: 100%;
+    }
+  }
+}

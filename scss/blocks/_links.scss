@@ -1,0 +1,46 @@
+.links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  gap: 20px;
+
+  &__item {
+    width: 100%;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px 20px 70px;
+    gap: 20px;
+    border: 1px solid $color-deep-sky-blue2;
+    border-radius: 10px;
+    background-image: $color-links;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 27px;
+    line-height: 100%;
+    color: $color-deep-sky-blue2;
+    outline: none;
+    transition: color $transition-300, background-image $transition-300, padding $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-white;
+      background-image: $color-links-hover;
+      padding: 20px 84px 20px 74px;
+    }
+
+    &--tickets {
+      color: $color-chartreuse;
+      background-image: $color-links-tickets;
+      border: 1px solid $color-chartreuse;
+
+      &:hover,
+      &:focus-visible {
+        background-image: $color-links-tickets-hover;
+      }
+    }
+  }
+}

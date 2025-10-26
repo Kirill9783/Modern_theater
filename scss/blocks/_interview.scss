@@ -1,0 +1,36 @@
+.interview {
+  background-image: $color-bg-gradient;
+  padding: 29px 0 50px;
+
+  &__wrapper {
+
+  }
+
+  &__link {
+    padding: 5px 5px 9px;
+    margin: 0 0 55px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: $color-white;
+    color: $color-black;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 27px;
+    border: 1px solid $color-white;
+    transition: color $transition-300, background-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      background-color: transparent;
+      color: $color-white;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 31px 46px;
+    margin: 0 0 50px;
+  }
+}

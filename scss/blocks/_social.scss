@@ -1,0 +1,40 @@
+.social {
+  padding: 61px 52px 31px;
+  border: 5px solid $color-nordic;
+  border-radius: 32px;
+
+  &__text {
+    font-weight: 500;
+    font-size: 30px;
+    margin: 0 0 35px;
+  }
+
+  &__list {
+    outline: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  &__link {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background-color: $color-white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $color-black-pearl;
+    transition: background-color $transition-300, color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-white;
+      background-color: $color-scooter;
+    }
+  }
+
+  &__icon {
+    width: 35px;
+    height: 30px;
+  }
+}

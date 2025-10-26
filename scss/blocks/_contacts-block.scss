@@ -1,0 +1,35 @@
+.contacts-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px 0 0;
+
+  &__tel {
+    font-size: 36px;
+    line-height: 28px;
+    margin: 0 0 15px;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+
+  &__email {
+    font-size: 24px;
+    line-height: 28px;
+    color: $color-summer-sky;
+    outline: none;
+    margin: 0 0 35px;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+
+  &__address {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}

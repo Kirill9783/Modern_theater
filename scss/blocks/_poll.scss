@@ -1,0 +1,22 @@
+.poll {
+  padding: 15px;
+  border: 1px solid $color-white;
+  border-radius: 10px;
+  max-width: 228px;
+  max-height: 166px;
+
+  &__text {
+    display: flex;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    gap: 5px;
+    margin: 0 0 20px;
+  }
+
+  &__icon {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+  }
+}

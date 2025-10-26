@@ -1,0 +1,106 @@
+.btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  line-height: 100%;
+  outline: none;
+  text-align: center;
+
+  &--aid {
+    padding: 11px;
+    border: 1px solid $color-malachite;
+    border-radius: 5px;
+    width: 160px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-transform: uppercase;
+    text-align: left;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    color: $color-chartreuse;
+    box-shadow: 0 0 18.3px 0 $color-vida-lova-45;
+    background-image: $color-aid-fon;
+  }
+
+  &--search {
+    padding: 0;
+  }
+
+  &--buy {
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: $color-white;
+    padding: 10px;
+    width: 227px;
+    border-radius: 10px;
+    background-image: $color-btn-buy-fon;
+
+    &:hover,
+    &:focus-visible {
+      width: 235px;
+      font-weight: 700;
+      color: $color-deep-sky-blue2;
+      background-image: unset;
+      background-color: $color-white;
+    }
+  }
+
+  &--buy-small {
+    padding: 5px;
+    width: 237px;
+    //text-align: center;
+    border: 1px solid $color-deep-sky-blue2;
+    border-radius: 5px;
+    background-image: $color-links;
+    font-weight: 700;
+    font-size: 25px;
+    color: $color-deep-sky-blue2;
+    transition: color $transition-300, background-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-black;
+      background-color: $color-deep-sky-blue2;
+    }
+  }
+
+  &--more {
+    padding: 10px;
+    //text-align: center;
+    background-color: $color-white;
+    color: $color-black;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 27px;
+    border: 1px solid $color-white;
+    transition: color $transition-300, background-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      background-color: transparent;
+      color: $color-white;
+    }
+  }
+
+  &--poll {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid $color-deep-sky-blue2;
+    border-radius: 5px;
+    background-image: $color-links;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: $color-deep-sky-blue2;
+    transition: color $transition-300, background-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-black;
+      background-color: $color-deep-sky-blue2;
+    }
+  }
+}

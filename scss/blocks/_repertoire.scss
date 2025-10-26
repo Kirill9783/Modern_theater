@@ -1,0 +1,89 @@
+.repertoire {
+
+  &__wrapper {
+    background-color: $color-black-pearl-06272f;
+    padding: 58px 86px 74px;
+    border-radius: 40px;
+    margin: 0 -46px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__link {
+    padding: 5px 5px 9px;
+    margin: 0 0 55px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: $color-white;
+    color: $color-black;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 27px;
+    border: 1px solid $color-white;
+    transition: color $transition-300, background-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      background-color: transparent;
+      color: $color-white;
+    }
+  }
+
+  &__swiper {
+    margin: 0 0 0 70px;
+    display: grid;
+    gap: 40px;
+  //
+  //
+  //
+  //    &-pagination {
+  //      display: flex;
+  //      gap: 40px;
+  //      //justify-content: center;
+  //      //position: absolute;
+  //      //z-index: 10;
+  //
+  //      .swiper-pagination-bullet {
+  //        background-color: $color-white;
+  //        width: 16px;
+  //        height: 16px;
+  //      }
+  //
+  //      .swiper-pagination-bullet-active {
+  //        background-color: $color-pink-flamingo;
+  //        box-shadow: 0 0 9.6px 0 $color-pink-flamingo-40;
+  //      }
+  //
+  //      //--swiper-pagination-bottom: 37px;
+  //    }
+  //
+  }
+
+  &__icon {
+    width: 19px;
+    height: 37px;
+  }
+
+  &__next,
+  &__prev {
+    color: $color-casper;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    padding: 0;
+  }
+
+  &__next {
+    right: 7%;
+  }
+
+  &__prev {
+    transform: rotate(180deg);
+    left: 7%;
+  }
+}

@@ -1,0 +1,49 @@
+// Colors
+
+$color-white: #ffffff;
+$color-white-72: rgba(255, 255, 255, 0.72);
+$color-black: #000000;
+$color-black-pearl: #001B21;
+$color-black-pearl-06272f: #06272f;
+$color-chartreuse: #90F101;
+$color-malachite: #00E353;
+$color-vida-loca: #538B01;
+$color-vida-lova-45: rgba(83, 139, 1, 0.45);
+$color-aid-fon: linear-gradient(90deg, rgba(0, 125, 46, 0.1) 0%, rgba(0, 227, 83, 0.1) 100%);
+$color-deep-sky-blue: #00B8EB;
+$color-deep-sky-blue2: #00CEFF;
+$color-btn-buy-fon: linear-gradient(90deg, #007C99 0%, #00CEFF 100%);
+$color-casper: #a7b3b6;
+$color-nordic: #05313b;
+$color-pink-flamingo: #ff60fd;
+$color-pink-flamingo-40: rgba(255, 96, 253, 0.4);
+$color-links: linear-gradient(90deg, rgba(0, 124, 153, 0.3) 0%, rgba(0, 206, 255, 0.3) 100%);
+$color-links-tickets: linear-gradient(90deg, rgba(83, 139, 1, 0.3) 0%, rgba(144, 241, 1, 0.3) 100%);
+$color-links-hover: linear-gradient(90deg, #007C99 0%, #00CEFF 100%);
+$color-links-tickets-hover: linear-gradient(90deg, #538B01 0%, #90F101 100%);
+$color-plakat-gradient: linear-gradient(270deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+$color-plakat-gradient-slider: linear-gradient(270deg, rgba(0, 0, 0, 0) 3.63%, #000000 71.09%);
+$color-bg-gradient: linear-gradient(180deg, #001B21 0%, #125464 45.67%, #001B21 100%);
+$color-reviews-card-border: linear-gradient(135.72deg, rgba(255, 255, 255, 0) -0.82%, #FFFFFF 32.29%, rgba(255, 255, 255, 0) 67.36%);
+$color-reviews-card-bg: linear-gradient(180deg, rgba(12, 95, 114, 0.45) 0%, rgba(0, 206, 255, 0.45) 64.42%, rgba(128, 231, 255, 0.45) 100%);
+$color-scooter: #24839A;
+$color-summer-sky: #2db9eb;
+$color-fire-engine-red: #de1121;
+$color-bali-hai: #8f9ea2;
+$color-alizarin: #E12039;
+$color-very-light-grey: #c9c9c9;
+
+
+// Typography
+
+$ff-open-sans: "Open Sans", "Arial", sans-serif;
+$ff-pt-serif: "PT Serif", "Times New Roman", serif;
+
+// Viewport
+
+$vp-tablet: 1023px;
+$vp-mobile: 374px;
+
+// Animations
+$transition-300: 0.3s ease-in;
+

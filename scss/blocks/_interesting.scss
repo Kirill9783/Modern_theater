@@ -1,0 +1,22 @@
+.interesting {
+  padding: 50px 0 100px;
+  
+  &__title {
+    margin: 0 0 67px;
+    font-weight: 600;
+    font-size: 80px;
+    line-height: 100%;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px 47px;
+  }
+
+  &__item {
+    width: calc(100%/3 - 94px/3);
+  }
+}

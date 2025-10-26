@@ -1,0 +1,52 @@
+.footer {
+  padding: 0 0 70px;
+
+  &__top-list {
+    display: flex;
+    gap: 90px;
+    padding: 0 43px;
+    margin: 0 0 108px;
+  }
+
+  &__top-item {
+    width: calc(50% - 45px);
+  }
+
+  &__cannot {
+    margin: 0 0 108px;
+  }
+
+  &__appeal {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 750px;
+    margin: 0 auto 108px;
+
+    &-title {
+      font-weight: 700;
+      font-size: 35px;
+      line-height: 150%;
+    }
+
+    &-description {
+      font-size: 20px;
+      line-height: 150%;
+      text-align: center;
+
+      &--see {
+        font-weight: 700;
+      }
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    gap: 5px;
+
+    &-information {
+      flex-shrink: 0;
+    }
+  }
+}

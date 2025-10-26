@@ -1,0 +1,33 @@
+.reviews {
+  padding: 0 0 50px;
+
+  &__link {
+    padding: 5px 5px 9px;
+    margin: 0 0 35px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: $color-white;
+    color: $color-black;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 27px;
+    border: 1px solid $color-white;
+    transition: color $transition-300, background-color $transition-300;
+
+    &:hover,
+    &:focus-visible {
+      background-color: transparent;
+      color: $color-white;
+    }
+  }
+
+  &__list {
+    display: flex;
+    gap: 55px;
+  }
+
+  &__item {
+    width: calc(50% - 55px/2);
+  }
+}
